@@ -25,7 +25,7 @@
     "monaco-editor": "npm:monaco-editor@^0.49.0",
     "event-loop-lag": "npm:event-loop-lag@^1.4.0",
     "remark": "npm:remark@^13.0.0",
-    "unist-util-select": "npm:unist-util-select@^3.0.4",
+    "unist-util-select": "npm:unist-util-select@^6.0.0",
     "@std/assert": "jsr:@std/assert@^1",
     "@logtape/logtape": "jsr:@logtape/logtape@^2.0.0"
   },
