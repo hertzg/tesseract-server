@@ -150,7 +150,7 @@ jobs:
           done <<< "$TAGS"
       - name: Create PR comment (first build only)
         if: ${{ github.event_name == 'pull_request' }}
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: cicd-report
           only_create: true
@@ -161,7 +161,7 @@ jobs:
             ```
       - name: Append build result
         if: ${{ github.event_name == 'pull_request' }}
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           header: cicd-report
           append: true
